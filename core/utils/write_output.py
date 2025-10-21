@@ -1,10 +1,8 @@
-from django.core.management.color import color_style
-from django.utils.termcolors import make_style
+from django.core.management.color import color_style, make_style
 
 def write_output(message, level="info"):
     """
     Stylise la sortie console pour les commandes management.
-    Usage: write_output("Roles initialisés", "info")
     """
     styles = {
         "info": color_style().SUCCESS,
